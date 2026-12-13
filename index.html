@@ -1,0 +1,163 @@
+<!doctype html><html dir=rtl lang=fa><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>PRIS | اتاق تصمیم</title>
+<style>
+*{box-sizing:border-box}body{--bg:#080e18;--card:#101a29;--line:#253345;--text:#eff6ff;--mut:#98abc3;--mint:#54ebcc;margin:0;background:var(--bg);color:var(--text);font:14px/1.9 Kalameh,Tahoma,"Noto Sans Arabic",sans-serif}body.light{--bg:#eef3f8;--card:white;--text:#122741;--mut:#465f78;--line:#d3dfe7;--mint:#007565}header,nav,.row,.tools,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row,footer{justify-content:space-between}header{padding:13px 4%;border-bottom:1px solid var(--line);background:var(--card)}main{width:92%;max-width:1590px;margin:auto}button,label,select{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:inherit;border-radius:10px;padding:7px 14px;transition:.2s}button:hover,label:hover,button.on{border-color:var(--mint);color:var(--mint)}nav button{border-color:transparent;color:var(--mut)}.cta{background:var(--mint);color:var(--bg);font-weight:bold;border:0}.cta:hover{color:var(--bg);filter:brightness(1.1)}.brand{font:bold 25px Arial;letter-spacing:4px;display:flex;gap:10px;align-items:center}.brand i{width:31px;height:29px;background:repeating-linear-gradient(90deg,var(--mint) 0 7px,transparent 7px 11px);transform:skew(-23deg);clip-path:polygon(0 0,100% 0,100% 50%,0 100%)}small,.dim,footer{color:var(--mut);font-size:12px}h1,h2,h3,p{margin:0}h1{font-size:25px}h2{font-size:17px}h3{font-size:15px}.intro{margin:21px 0 15px}.tag{border-radius:24px;padding:3px 11px;background:#65e8c914;color:var(--mint);font-size:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 335px;gap:16px}section,aside,dialog{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}aside,.pad,dialog{padding:20px}.scene{color:#eff6ff;position:relative;background:radial-gradient(ellipse at 50% 45%,#17364b80,transparent 68%),radial-gradient(#34465c90 .8px,transparent .9px) 0 0/21px 21px,#0b1422;display:flex;flex-direction:column;justify-content:space-between}.scene .row{padding:14px 19px}.scene button{background:#121f31;border-color:#304259;color:#b6c7db;padding:4px 11px}.scene .on,.scene button:hover{color:#64efd0;border-color:#3aa998}.scene small{color:#a3b6cc}svg{width:100%;display:block;max-height:495px;overflow:visible}svg text{fill:#f5f9ff;text-anchor:middle;font:bold 15px Tahoma,"Noto Sans Arabic",sans-serif;direction:rtl}svg .val{font: bold 18px Arial;direction:ltr;fill:currentColor}.node{cursor:pointer}.node:hover,.node:focus{filter:brightness(1.35)}.spin{animation:turn 65s linear infinite}.flow{animation:move 4s linear infinite}.paused *{animation-play-state:paused!important}@keyframes turn{to{transform:rotate(360deg)}}@keyframes move{to{stroke-dashoffset:-80}}.num,bdi{font:600 19px Arial;font-variant-numeric:tabular-nums}.num{font-size:31px;color:var(--mint)}hr{border:none;border-top:1px solid var(--line);margin:16px 0}input[type=range]{width:100%;direction:ltr;accent-color:var(--mint);margin:15px 0;cursor:pointer}.metric{margin:13px 0}.full{width:100%;margin-top:10px}.list{margin-top:16px}.project{display:grid;grid-template-columns:2fr 1.3fr 1fr 1fr 1fr;align-items:center;gap:18px;padding:13px 20px;border-top:1px solid var(--line);cursor:pointer}.project:hover,.picked{background:#58daca0b}.bar{height:5px;border-radius:6px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:currentColor}footer{padding:16px 0}dialog{color:inherit;width:min(640px,95%);max-height:85vh;overflow:auto}dialog::backdrop{background:#010711b0;backdrop-filter:blur(6px)}.item{padding:12px 0;border-bottom:1px solid var(--line)}input[type=number]{width:84px;background:var(--bg);color:inherit;border:1px solid var(--line);padding:6px;border-radius:6px}select{max-width:100%}#hint{font-size:13px;border-right:2px solid var(--mint);padding-right:10px;margin:13px 0}.scene svg{margin:auto}.legend{border-top:1px solid #263647}.scene .view{overflow:hidden;display:flex;flex:1;align-items:center}summary{cursor:pointer} @media(max-width:1000px){.layout{grid-template-columns:1fr}header{gap:15px}nav{order:3;width:100%;justify-content:center}nav button{padding:4px 8px}.project{gap:6px;padding:10px;font-size:12px}.scene .row{padding:12px}.intro{margin:14px 0}h1{font-size:21px}}@media(max-width:600px){main{width:96%}.project{grid-template-columns:2fr 1fr 1fr}.project>*:nth-child(4),.project>*:nth-child(5){display:none}.scene .view{overflow:auto}.view svg{min-width:600px}.tools{gap:5px}button,label{padding:6px 9px;font-size:12px}.brand{font-size:20px}.scene{border-radius:12px}nav{gap:3px}.scene .row{gap:6px}}
+</style>
+<header><div class=brand dir=ltr><i></i> PRIS</div><nav id=nav></nav><div class=tools><button onclick="document.body.classList.toggle('light')" title="تغییر پوسته">◐</button><label>↑ ورود از Primavera<input hidden id=file type=file accept=".xer"></label></div></header>
+<main><div class="row intro"><div><small>گروه صنعتی &nbsp; / &nbsp; سبد پروژه‌ها &nbsp; / &nbsp; نسخه آزمایشی 1.0</small><h1 id=title></h1></div><div class=tools><span class=tag id=source>● داده‌های نمونه</span><button onclick="assume()">تنظیم مفروضات</button><button onclick="screenMode()" title="تمام‌صفحه">⛶</button></div></div>
+<div class=layout><section class=scene id=scene><div class=row><div id=modes class=tools></div><div class=tools><button onclick="zoom(.2)">＋</button><button onclick="zoom(-.2)">−</button><button id=pause onclick="toggle()">Ⅱ</button></div></div><div class=view id=view></div><div class="row legend"><small id=legend></small><small dir=ltr style="letter-spacing:2px">PRIS &nbsp; / &nbsp; TWIN 01</small></div></section><aside id=side></aside></div>
+<section class=list><div class="row pad"><h2 id=listTitle>وضعیت پروژه‌ها</h2><div class=tools><button onclick="sortRisk=!sortRisk;table()">مرتب‌سازی بر اساس ریسک ↕</button><button onclick="historyView()">سوابق تصمیم</button></div></div><div id=rows></div></section>
+<footer>مدل نمایشی • مبالغ به میلیارد تومان • سناریوها از داده واقعی جدا هستند<button onclick="method()">روش محاسبه و محدودیت‌ها</button></footer></main>
+<dialog id=modal><div class=row><h2 id=caption></h2><button onclick="el('modal').close()">✕</button></div><div id=body></div></dialog>
+<script>
+const el=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fmt=n=>Number(n.toFixed(1)).toLocaleString('en-US'),buttons=(arr,idx,fn)=>arr.map((s,i)=>'<button class="'+(i===idx?'on':'')+'" onclick="'+fn+'('+i+')">'+s+'</button>').join('');
+const names=['عرشه فرماندهی','زنجیره اثر','تخصیص نقدینگی','برنامه پروژه'];
+const P=[
+['نیروگاه سیکل ترکیبی',62,68,420,32,70,48,35,120,0],
+['نیروگاه خورشیدی',78,32,230,16,25,24,12,60,1],
+['خط انتقال برق',45,84,560,50,45,60,48,150,0],
+['پالایشگاه ساحل',71,52,380,34,50,32,18,95,2],
+['معدن مس',56,42,290,38,35,28,15,75,1],
+['پتروشیمی شرق',83,73,640,15,80,42,30,110,2]
+].map(([name,progress,risk,cash,due,late,delay,save,cost,group],i)=>({name,progress,risk,cash,due,late,delay,save,cost,group,id:'P-00'+(i+1),pay:0}));
+let sel=2,page=0,mode=0,scale=1,budget=500,horizon=120,shock=[0,0,0],sortRisk=false,imports=[],plan=0,focus=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const groupNames=['جرثقیل مشترک','تأمین‌کننده مشترک','پیمانکار مشترک'],color=p=>p.risk>=75?'#ff7985':p.risk>=55?'#ffc477':'#51ebca',used=()=>P.reduce((s,p)=>s+p.pay,0),sum=fn=>P.reduce((s,p)=>s+fn(p),0);
+function calc(p,pay=p.pay,extra=shock[p.group]){
+ let delay=p.delay+extra-Math.floor(p.save*Math.min(pay,p.cost)/p.cost),day=p.due+p.late+delay;
+ return {delay,day,cash:day<=horizon?p.cash:0}
+}
+function popup(name,s){el('caption').textContent=name;el('body').innerHTML=s;el('modal').showModal()}
+function screenMode(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen?.()}
+function toggle(){paused=!paused;el('scene').classList.toggle('paused',paused);el('pause').innerText=paused?'▶':'Ⅱ'}
+function zoom(d){scale=Math.max(.7,Math.min(2.6,scale+d));let svg=document.querySelector('#view svg');if(svg){svg.style.minWidth=Math.max(580,el('view').clientWidth*scale)+'px';svg.style.maxHeight='none';el('view').style.cssText='overflow:auto;max-height:510px;display:block';el('view').scrollLeft=0}}
+function go(i){if(i===3&&!imports.length){el('file').click();return}page=i;mode=0;render()}
+function pick(i){sel=i;render()}
+function change(i){mode=i;render()}
+function gear(x,y,r,c,value,label,active,idx){
+ let n=Math.round(r/3.6),pts=[];
+ for(let i=0;i<n;i++)for(let [a,b] of [[0,.91],[.16,1],[.64,1],[.80,.91]]){
+ let t=(i+a)*2*Math.PI/n;pts.push([Math.cos(t)*r*b,Math.sin(t)*r*b].map(v=>v.toFixed(2)).join(','))}
+ let ring=(r,f,stroke,w,d='')=>`<circle r="${r}" fill="${f}" stroke="${stroke}" stroke-width="${w}" stroke-dasharray="${d}"/>`;
+ return `<g transform="translate(${x} ${y})" style="color:${c}" ${idx>=0?'class="node" tabindex="0" role="button" onclick="pick('+idx+')" onkeydown="if(event.key===\'Enter\')pick('+idx+')"':''}>
+ ${active?ring(r+6,'none',c,1.6,'5 4')+ring(r+12,'none',c+'44',1):''}
+ <circle r="${r*1.58}" fill="url(#halo)" opacity="${active?.9:.4}"/>
+ <g class="spin" style="animation-duration:${40+r}s;animation-direction:${idx%2?'reverse':'normal'}">
+ <polygon points="${pts.join(' ')}" fill="url(#metal)" stroke="${c}" stroke-width="1.1"/>
+ ${ring(r*.85,'#0a1626','#8094ac',1)+ring(r*.77,'none',c+'99',r*.09,'2 5')+ring(r*.64,'url(#metal)','#6c839a',1)+ring(r*.54,'#0a1727',c,1)}
+ </g><text class="val" y="6">${value}</text>
+ <text y="${r+29}">${esc(label)}</text></g>`
+}
+const defs=`<defs><linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#a6bdd0"/><stop offset=".24" stop-color="#425c74"/><stop offset=".5" stop-color="#172439"/><stop offset=".73" stop-color="#486279"/><stop offset="1" stop-color="#0c1421"/></linearGradient><radialGradient id="halo"><stop stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient></defs>`;
+function line(x,y,X,Y,c,rev=false){return `<path d="M${x} ${y} L${X} ${Y}" stroke="${c}35" stroke-width="5"/><path class="flow" style="animation-direction:${rev?'reverse':'normal'}" d="M${x} ${y} L${X} ${Y}" stroke="${c}" stroke-width="2" stroke-dasharray="8 32"/>`}
+function graph(){
+ let p=P[sel],s='',g='',leg='درصد پیشرفت روی چرخ‌دنده‌ها • رنگ بر اساس ریسک پایه';
+ let coords=[[237,75],[563,75],[674,210],[563,357],[237,357],[126,210]];
+ if(page===0||page===2){
+ s='<g fill="none" stroke="#7baccc26"><ellipse cx="400" cy="212" rx="305" ry="147"/><ellipse cx="400" cy="212" rx="330" ry="166" stroke-dasharray="2 7"/><circle cx="400" cy="212" r="118" stroke-dasharray="3 9"/></g>';
+ P.forEach((q,i)=>{let [x,y]=coords[i],c=color(q);s+=line(400,212,x,y,i===sel||q.pay?c:'#455c72',page===0);g+=gear(x,y,46,c,page===2?q.pay:q.progress+'%',q.name,i===sel,i)});
+ g+=gear(400,212,79,'#59ead3',page===2?budget-used():Math.round(sum(q=>q.progress)/P.length)+'%',page===2?'مانده بودجه':'میانگین پیشرفت',false,-1);
+ if(page===2)leg='پرداخت پیشنهادی هر پروژه • میلیارد تومان';
+ }else if(page===1){
+ let group=P.filter(q=>q.group===p.group),rev=mode===2;
+ let data=mode===1?[[400,75,groupNames[p.group],'+'+shock[p.group]+'d'],...group.map((q,i)=>[210+i*380,245,q.name,calc(q).delay+'d',P.indexOf(q)]),[400,365,'وصول در افق انتخابی',group.reduce((s,q)=>s+calc(q).cash,0)]]:
+ [[675,80,groupNames[p.group],'+'+shock[p.group]+'d'],[510,183,p.name,calc(p).delay+'d',sel],[325,268,'سررسید صورت‌وضعیت',p.due+calc(p).delay+'d'],[133,355,'وصول کارفرما',calc(p).day+'d']];
+ (mode===1?[[0,1],[0,2],[1,3],[2,3]]:[[0,1],[1,2],[2,3]]).forEach(([a,b])=>s+=line(...data[a].slice(0,2),...data[b].slice(0,2),rev?'#c29cff':'#5ae7ce',rev));
+ data.forEach(([x,y,n,v,i],k)=>g+=gear(x,y,49,k===0?'#ffc477':i!=null?color(P[i]):'#54ebcc',v,n,i===sel,i??-1));
+ leg=rev?'ردیابی عوامل فرضی از وصول تا منبع اختلال • d = روز':mode===1?'اثر منبع مشترک بر دو پروژه • روز تأخیر و مبلغ وصول':'اختلال ← تأخیر ← سررسید ← وصول • d = روز';
+ }else return schedule();
+ el('legend').innerText=leg;el('view').innerHTML='<svg viewBox="0 0 800 448">'+defs+s+g+'</svg>'
+}
+function metric(n,v){return '<div class="row metric"><span class=dim>'+n+'</span><bdi dir=ltr>'+v+'</bdi></div>'}
+function side(){let p=P[sel],a=calc(p,0),b=calc(p);
+ el('side').innerHTML=`<div class=row><span class=tag>${p.id}</span><span style="color:${color(p)}">● ریسک ${p.risk>=75?'بحرانی':p.risk>=55?'بالا':'متوسط'} · ${p.risk}</span></div><h2 style="margin-top:12px">${p.name}</h2><small>${groupNames[p.group]} · تأخیر افزوده ${shock[p.group]} روز</small><hr><div class=row>تزریق نقدینگی <strong class=num id=amount>${p.pay}</strong></div><input aria-label="تزریق نقدینگی" id=slider type=range min=0 max="${Math.min(p.cost,budget-used()+p.pay)}" value="${p.pay}" oninput="allocate(+this.value)"><div class=row><small>سقف مؤثر ${p.cost}</small><small id=left>مانده بودجه ${budget-used()}</small></div><div id=effects></div>
+ <button class="cta full" onclick="go(${page===1?2:1})">${page===1?'بررسی تخصیص نقدینگی':'مشاهده زنجیره اثر'} ←</button>
+ ${page===2?'<button class=full onclick="optimize()">پیشنهاد برای بیشترین وصول</button><button class=full onclick="save()">ثبت سناریو</button><button class=full onclick="P.forEach(p=>p.pay=0);render()">صفر کردن پرداخت‌ها</button>':'<button class=full onclick="go(2)">مقایسه تخصیص‌ها</button>'}`;effects()}
+function effects(){
+ let p=P[sel],a=calc(p,0),b=calc(p);
+ el('effects').innerHTML=metric('تأخیر اجرا · روز',a.delay+' → '+b.delay)+metric('روز وصول از امروز',a.day+' → '+b.day)+metric('مبلغ صورت‌وضعیت',fmt(p.cash))+`<div id=hint>${b.cash?'وصول در افق '+horizon+' روزه قرار دارد.':'وصول '+(b.day-horizon)+' روز بعد از افق انتخابی است.'}</div><hr>`+metric('وصول کل سبد · '+horizon+' روز',fmt(sum(q=>calc(q,0).cash))+' → '+fmt(sum(q=>calc(q).cash)))
+}
+function allocate(v){P[sel].pay=v;el('amount').innerText=v;el('left').innerText='مانده بودجه '+(budget-used());effects();graph();table()}
+function table(){if(page===3)return;
+el('rows').innerHTML='<div class="project dim"><span>پروژه</span><span>پیشرفت</span><span>ریسک از 100</span><span>روز وصول</span><span>پرداخت</span></div>'+[...P].sort((a,b)=>sortRisk?b.risk-a.risk:0).map(q=>`<div class="project ${q===P[sel]?'picked':''}" onclick="pick(${P.indexOf(q)});el('title').scrollIntoView({behavior:'smooth'})"><span>${q.name}</span><div>${q.progress}%<div class=bar><i style="width:${q.progress}%;color:${color(q)}"></i></div></div><span style="color:${color(q)}">● ${q.risk}</span><span>${calc(q).day}</span><span>${q.pay}</span></div>`).join('')}
+function render(){
+ scale=1;el('view').style.cssText='';el('source').innerText=page===3?'● فایل محلی XER':'● داده‌های نمونه';el('title').innerText=names[page];el('nav').innerHTML=buttons(names,page,'go');
+ el('modes').innerHTML=page===1?buttons(['عمودی','افقی','معکوس'],mode,'change'):'<strong>' + ['دوقلوی دیجیتال','','توزیع بودجه','ساختار شکست کار'][page]+'</strong>';
+ el('listTitle').innerText=page===3?'فعالیت‌های بسته انتخابی':'وضعیت پروژه‌ها';document.querySelector('.list .tools').hidden=page===3;document.querySelector('.list .tools').style.display=page===3?'none':'flex';document.querySelector('.intro button').style.display=page===3?'none':'';
+ graph();if(page!==3){side();table()}}
+function assume(){
+ popup('مفروضات سناریو', ['کل بودجه','افق وصول · روز',...groupNames.map(n=>'تأخیر اضافی '+n+' · روز'),...['روز تا سررسید بدون تأخیر اجرا','تأخیر پرداخت کارفرما','تأخیر پایه اجرا','حداکثر روز قابل جبران','سقف پرداخت مؤثر','مبلغ صورت‌وضعیت'].map(n=>P[sel].name+' • '+n)].map((s,i)=>'<div class="row item">'+s+'<input type=number min=0 id=a'+i+' value="'+[budget,horizon,...shock,...['due','late','delay','save','cost','cash'].map(k=>P[sel][k])][i]+'"></div>').join('')+'<button class="full cta" onclick="apply()">اعمال و محاسبه مجدد</button>')}
+function apply(){let v=Array.from({length:11},(_,i)=>el('a'+i).valueAsNumber);if(v.some(x=>!Number.isInteger(x)||x<0||x>1e6)||v[0]<used()||v[8]>v[7]||v[9]<Math.max(1,P[sel].pay)||!v[1])return alert('عدد صحیح بین 0 و یک میلیون وارد کنید. بودجه و سقف پرداخت نباید از تخصیص کمتر باشند. جبران از تأخیر پایه بیشتر نباشد و افق و سقف مثبت باشند.');[budget,horizon]=v;shock=v.slice(2,5);['due','late','delay','save','cost','cash'].forEach((k,i)=>P[sel][k]=v[i+5]);el('modal').close();render()}
+function optimize(){
+ let costs=P.map(p=>{let n=calc(p,0).day-horizon;if(n<=0)return 0;if(n>p.save)return Infinity;let x=Math.ceil(n*p.cost/p.save);while(x<p.cost&&calc(p,x).day>horizon)x++;return x});
+ let best={score:-1};
+ for(let m=0;m<64;m++){let pay=costs.map((x,i)=>m&1<<i?x:0),cost=pay.reduce((a,b)=>a+b,0);if(cost>budget)continue;
+ let score=sum(p=>calc(p,pay[P.indexOf(p)]).cash);if(score>best.score||score===best.score&&cost<best.cost)best={score,pay,cost}}
+ P.forEach((p,i)=>p.pay=best.pay[i]);render();popup('پیشنهاد تخصیص',metric('وصول در افق سناریو',fmt(best.score))+metric('مصرف بودجه',best.cost)+P.map(p=>metric(p.name,p.pay)).join('')+'<small>۶۴ ترکیب بررسی شد. در وصول برابر، پرداخت کمتر انتخاب می‌شود. این پیشنهاد جایگزین تخصیص آزمایشی قبلی شد.</small>')}
+function method(){popup('مبنای محاسبه',`<p>سه پروژه اول از نمونه مخزن PRIS و سه پروژه دیگر فرضی هستند. همه مبالغ و روابط نمایشی‌اند. سرعت چرخش تزئینی است. رنگ‌ها ریسک پایه را نشان می‌دهند.</p><hr>روز وصول = روز سررسید پایه + تأخیر کارفرما + تأخیر اجرا + اختلال منبع مشترک − روزهای جبران‌شده.<p>جبران برابر بخش صحیح نسبت پرداخت به سقف مؤثر ضربدر حداکثر روز قابل جبران است. وصول فقط برای روزهای داخل افق جمع می‌شود. هدف، بیشینه کردن وصول ناخالص با یک بودجه ثابت است. سود، تعهدات اجباری و احتمال نکول لحاظ نشده‌اند.</p><hr>در XER پیشرفت فعالیت از وضعیت، درصد فیزیکی یا مدت باقیمانده تخمین زده می‌شود. میانگین‌ها ساده‌اند. پیوندهای فعالیت از TASKPRED خوانده می‌شوند. بودجه نمونه به این فایل متصل نیست.`)}
+function save(){try{let a=JSON.parse(localStorage.pris1||'[]');a.unshift({date:new Date().toLocaleString('fa-IR'),budget,horizon,shock,P});localStorage.pris1=JSON.stringify(a.slice(0,30));historyView()}catch{alert('ذخیره محلی در این مرورگر مجاز نیست')}}
+function historyView(){let a=[];try{a=JSON.parse(localStorage.pris1||'[]')}catch{}popup('سناریوهای ذخیره‌شده در این مرورگر',a.map((r,i)=>'<div class="row item">'+esc(r.date)+' • بودجه '+esc(r.budget)+'<button onclick="restore('+i+')">بازیابی</button></div>').join('')||'در بخش تخصیص نقدینگی، سناریو را ثبت کنید.')}
+function restore(i){let r=JSON.parse(localStorage.pris1)[i];budget=r.budget;horizon=r.horizon;shock=r.shock;P.forEach((p,j)=>{for(let k of ['due','late','delay','save','cost','cash','pay'])p[k]=Number(r.P[j][k])});el('modal').close();go(2)}
+function parseXER(text) {
+  const tables = Object.create(null);
+  let cur = null;
+  const lines = text.split(/\r?\n/);
+  for (const line of lines) {
+    if (!line) continue;
+    const p = line.split("\t");
+    const tag = p[0];
+    if (tag === "%T") { cur = p[1]; tables[cur] = { fields: [], rows: [] }; }
+    else if (tag === "%F" && cur) { tables[cur].fields = p.slice(1); }
+    else if (tag === "%R" && cur) {
+      const vals = p.slice(1), o = Object.create(null);
+      tables[cur].fields.forEach((f, i) => { o[f] = vals[i] === undefined ? "" : vals[i]; });
+      tables[cur].rows.push(o);
+    } else if (tag === "%E") break;
+  }
+  return tables;
+}
+
+const num = (v) => { const n = parseFloat(v); return Number.isFinite(n) ? n : 0; };
+function taskActual(t) {
+  const st = t.status_code;
+  if (st === "TK_Complete") return 100;
+  if (st === "TK_NotStart") return 0;
+  const phys = num(t.phys_complete_pct);
+  if (phys > 0) return Math.min(100, phys);
+  const tgt = num(t.target_drtn_hr_cnt), rem = num(t.remain_drtn_hr_cnt);
+  if (tgt > 0) return Math.max(0, Math.min(100, ((tgt - rem) / tgt) * 100));
+  return 0;
+}
+el('file').onchange=async e=>{
+ let f=e.target.files[0];if(!f)return;e.target.value='';
+ try{let bytes=await f.arrayBuffer(),s=new TextDecoder().decode(bytes);if(s.includes('�'))s=new TextDecoder('windows-1256').decode(bytes);
+ let t=parseXER(s),tasks=t.TASK.rows,w=new Map((t.PROJWBS?.rows||[]).map(q=>[q.wbs_id,q.wbs_name])),links=new Map;
+ for(let q of t.TASKPRED?.rows||[]){if(!links.has(q.task_id))links.set(q.task_id,[]);links.get(q.task_id).push(q.pred_task_id)}
+ let plans=new Map;
+ for(let q of tasks){let id=q.proj_id||'XER';if(!plans.has(id))plans.set(id,{id,name:t.PROJECT?.rows.find(r=>r.proj_id===id)?.proj_short_name||id,groups:new Map,all:new Map});
+ let a=plans.get(id),key=q.wbs_id||'—';if(!a.groups.has(key))a.groups.set(key,{name:w.get(key)||key,items:[]});q.pred=links.get(q.task_id)||[];a.groups.get(key).items.push(q);a.all.set(q.task_id,q.task_code||q.task_name)}
+ if(!plans.size)throw Error();imports=[...plans.values()].map(a=>({...a,groups:[...a.groups.values()]}));plan=focus=0;go(3)
+ }catch{alert('جدول فعالیت‌های XER قابل خواندن نیست.')}}
+function groupPick(i){focus=i;render()}
+function traceTask(i,reverse=false){
+ const a=imports[plan],all=a.groups.flatMap(g=>g.items),target=all[i],edges=new Map,lookup=new Map(all.map(q=>[q.task_id,q]));
+ for(const q of all)for(const pre of q.pred){
+ let from=reverse?q.task_id:pre,to=reverse?pre:q.task_id;
+ if(!edges.has(from))edges.set(from,[]);edges.get(from).push(to)}
+ let seen=new Set([target.task_id]),queue=[[target.task_id,0]],out='';
+ for(let [key,d] of queue){
+ let q=lookup.get(key);
+ out+='<div class="item"><small>سطح '+d+' · '+esc(q?.task_code||key)+'</small><br>'+esc(q?.task_name||'خارج از پروژه')+'</div>';
+ for(let next of edges.get(key)||[])if(!seen.has(next)){seen.add(next);queue.push([next,d+1])}}
+ popup('روابط برنامه · '+queue.length+' فعالیت',buttons(['فعالیت‌های وابسته','پیش‌نیازها'],+reverse,'flipTrace')+'<p class=dim>مسیرهای ثبت‌شده در TASKPRED به ترتیب فاصله از فعالیت منتخب. وابستگی به‌تنهایی اثبات علت تأخیر نیست.</p>'+out);
+ window.flipTrace=v=>traceTask(i,!!v)
+}
+function schedule(){
+ let a=imports[plan],b=a.groups[focus],start=6*Math.floor(focus/6),coords=[[237,75],[563,75],[674,210],[563,357],[237,357],[126,210]],avg=v=>Math.round(v.reduce((s,q)=>s+taskActual(q),0)/v.length);
+ let s='',g='';a.groups.slice(start,start+6).forEach((q,i)=>{let [x,y]=coords[i];s+=line(400,210,x,y,'#58c7df');g+=gear(x,y,46,'#65dbc9',avg(q.items)+'%',q.name.slice(0,20),q===b,i+start).replace('pick(','groupPick(').replace('pick(','groupPick(')});
+ el('view').innerHTML='<svg viewBox="0 0 800 448">'+defs+s+g+gear(400,210,78,'#72cfff',avg([...a.all.keys()].length?a.groups.flatMap(q=>q.items):[])+'%',a.name.slice(0,24),false,-1)+'</svg>';
+ el('legend').innerText='پیشرفت میانگین ساده • بسته‌های '+(start+1)+' تا '+Math.min(start+6,a.groups.length);
+ let options=(arr,i)=>arr.map((q,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+esc(q.name)+'</option>').join('');
+ el('side').innerHTML='<h2>برنامه واردشده</h2><select class=full onchange="plan=+this.value;groupPick(0)">'+options(imports,plan)+'</select>'+metric('تعداد فعالیت',a.all.size)+metric('بسته‌های دارای فعالیت',a.groups.length)+'<hr>انتخاب بسته<select class=full onchange="groupPick(+this.value)">'+options(a.groups,focus)+'</select>'+metric('فعالیت تکمیل‌شده',b.items.filter(q=>taskActual(q)===100).length)+'<p class=dim>فایل فقط در حافظه مرورگر است. نمای مالی و زنجیره اثر از داده‌های نمونه استفاده می‌کنند.</p><button class=full onclick="go(0)">بازگشت به سبد نمونه</button>';
+ let indexes=new Map(a.groups.flatMap(g=>g.items).map((q,i)=>[q,i]));el('rows').innerHTML=b.items.map(q=>'<div class="item pad"><strong>'+esc(q.task_code)+' · '+esc(q.task_name)+'</strong> — '+Math.round(taskActual(q))+'% <button onclick="traceTask('+indexes.get(q)+')">ردیابی روابط</button><br><small>پیش‌نیازها · '+esc(q.pred.map(k=>a.all.get(k)||k).join('، ')||'—')+' | پایان برنامه‌ای · '+esc(q.target_end_date||'—')+'</small></div>').join('')
+}
+paused=!paused;toggle();render()
+</script></html>
